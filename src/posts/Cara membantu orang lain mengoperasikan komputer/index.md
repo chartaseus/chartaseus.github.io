@@ -1,17 +1,15 @@
 ---
-published: 2026-04-13
-modified:
+date: 2026-04-13
+updated:
   - 2026-06-15T09:02:37+07:00
   - 2026-05-25T13:16:05+07:00
   - 2026-04-13T15:08:15+07:00
 title: Cara membantu orang lain mengoperasikan komputer.
 description: Terjemahan “How to help someone use a computer.” Membantu orang lain mengoperasikan komputer tanpa mengintimidasi.
-permalink: how/
+slug: how
 tags:
   - tips-and-trick
   - lang-bahasa-Indonesia
-updated:
-  - 2026-12-13T13:25:32+07:00
 created: 2026-12-11T22:04:04+07:00
 enveloppe_publish: true
 ---

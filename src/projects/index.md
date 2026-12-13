@@ -1,15 +1,11 @@
 ---
-draft: false
-published: 2026-05-01
-modified:
+date: 2026-05-01
+updated:
+  - 2026-12-13T14:32:43+07:00
   - 2026-05-01T13:25:24+07:00
 title: Projects
 description:
-permalink:
-tags:
 enveloppe_publish: true
-updated:
-  - 2026-12-13T13:23:52+07:00
 created: 2026-12-13T07:59:24+07:00
 ---
 ## [Chord Transposer](https://chordtransposer.yay.boo)  
