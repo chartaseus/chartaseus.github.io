@@ -1,7 +1,7 @@
 ---
 date: 2018-12-19
 updated:
-  - 2026-12-13T15:14:25+07:00
+  - 2026-12-13T15:18:28+07:00
   - 2025-11-16T16:23:29+07:00
   - 2025-11-09T19:14:28+07:00
   - 2025-11-07T05:13:09+07:00
@@ -25,10 +25,7 @@ Ketika menjelajahi fitur-fitur Gboard, saya menemukan bahwa ternyata banyak juga
     Ketika sedang mengetik dan perlu membuka kamus untuk suatu alasan, kamu tidak perlu keluar dari aplikasi lalu berpindah ke aplikasi penerjemah atau web browser untuk mencari terjemahan. Cukup tekan Ikon Google di kiri atas G-board, dan tekan ikon yang mirip ikon Google Translate, ketik kata yang ingin diterjemahkan di kolom teks yang muncul, pilih bahasa asal dan tujuan, lalu tekan tombol centang di kanan bawah keyboard. Terjemahan kata yang diinginkan akan langsung muncul di akhir kursor. *Catatan*: Kalau ikon Google Translate tidak tampak, tekan ikon titik tiga dan akan tampil ikon Google Translate bersama ikon-ikon lain. Kalau kamu sering menggunakan fitur penerjemah ini, kamu bisa menggeser ikon Google Translate ke bar atas menggantikan ikon lainnya agar dapat lebih cepat diakses.  
 3. ***Edit mode***  
     Kalau kamu cuma sedang ingin mengedit dan tidak mengetik, kamu bisa mengubah keyboard menjadi fasilitas editing yang memberi kemudahan memindahkan kursor, menyalin dan menempel teks. Tekan ikon Google di kiri atas G-board, lalu tekan ikon yang mirip huruf I. Papan ketik akan digantikan oleh tombol panah ke atas, bawah, kiri, dan kanan, seperti yang ada di keyboard komputer, Tombol Pilih, Salin, dan Tempel, serta tombol untuk memindahkan kursor ke awal teks dan ke akhir teks, seperti tombol `Pg Up` dan `Pg Dn` di komputer. Fitur ini memudahkan jika kamu ingin mengorganisir teks panjang. Untuk kembali ke papan ketik normal, cukup tekan tombol panah di sudut kiri atas.  
-    <figure>  
-		<img src="../../files/edit-mode.jpg" alt="">  
-		<figcaption></figcaption>  
-	</figure>  
+    ![edit-mode.jpg](files/edit-mode.jpg)  
 4. **Simbol-simbol yang jarang diketahui**  
 	Satu tombol di papan ketik simbol biasanya menyembunyikan beberapa simbol lain yang sejenis yang bisa ditemukan dengan menekan-tahan tombol tersebut.  
     - Tombol angka `1` – `0` menyimpan versi _superscipt_ dari angka tersebut dan pecahan umum seperti `¼`, `¹`, dan `⅝`.  
