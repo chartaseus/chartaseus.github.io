@@ -1,14 +1,2 @@
-.DS_Store
-.gitignore
-node_modules
-public
-prof
-tsconfig.tsbuildinfo
-.quartz-cache
-private/
-.replit
-replit.nix
-#content/.obsidian/plugins/*/data.json
-content/.obsidian/workspace-mobile.json
-.trash/
-/content/.obsidian/workspace.json
+node_modules/
+_site/
