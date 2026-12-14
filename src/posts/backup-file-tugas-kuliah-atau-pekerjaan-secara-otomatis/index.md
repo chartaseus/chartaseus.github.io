@@ -1,7 +1,7 @@
 ---
 published: 2018-12-07
 updated:
-  - 2026-12-14T09:56:11+07:00
+  - 2026-12-14T10:28:21+07:00
   - 2026-06-15T08:45:32+07:00
   - 2025-11-16T16:26:09+07:00
   - 2025-11-06T15:06:11+07:00
@@ -16,7 +16,7 @@ created: 2026-10-06T12:50:18+07:00
 ---
 _Edit 1 September 2023 – Instruksi dan screenshot diperbarui sesuai dengan versi Google Drive terbaru._  
   
-[↓ Langsung ke tutorial](#Menginstal Google Drive for Desktop)  
+[↓ Langsung ke tutorial](#instal)  
   
 Saat ini makin banyak orang yang menggemari _cloud storage_ karena tidak makan tempat di _hard drive_ komputer, lebih mudah di-_share_ dan dikolaborasikan, serta menghindarkan dari musibah kehilangan file yang rawan terjadi jika hanya disimpan di komputer.  
   
@@ -26,7 +26,7 @@ Sekarang tidak perlu khawatir lupa _back up_ dan sebagainya, karena ada cara sup
   
 _==(Google Drive for Desktop hanya tersedia untuk Windows 10 atau yang lebih baru, dan macOS Catalina 10.15.7 atau yang lebih baru. Tutorial ini dibuat untuk pengguna Windows.)==_  
   
-### Menginstal Google Drive for Desktop  
+<h3 id="instal">Menginstal Google Drive for Desktop</h3>  
   
 Kunjungi [google.com/drive/download/](https://google.com/drive/download/) menggunakan komputer atau laptop, dan klik tombol **Download Drive untuk desktop**.  
   
