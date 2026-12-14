@@ -30,9 +30,11 @@ Ada dua lokasi penyimpanan dalam Google Drive di Google Workspace:
   
 1. Ruang penyimpanan pribadi di **My Drive (Drive Saya)**, yang juga tersedia di Google Drive umum, dan  
 2. Ruang penyimpanan bersama (yang dapat dipisahkan berdasarkan tim atau proyek) di **Shared Drives (Drive Bersama)** (khusus Google Workspace)  
-  
-> [!important]+ Sangat dianjurkan  
-> Untuk memahami prinsip dasar Google Drive, luangkan waktu untuk mempelajari [Cara menggunakan Google Drive (Bahasa Indonesia)](https://support.google.com/drive/answer/2424384?hl=id&ref_topic=14940) dan [cara menggunakan Drive Bersama](https://support.google.com/a/users/answer/9310351?hl=id)  
+
+<div class="card hint">
+  <p><strong>Sangat dianjurkan</strong></p>
+  <p>Untuk memahami prinsip dasar Google Drive, luangkan waktu untuk mempelajari <a href="https://support.google.com/drive/answer/2424384?hl=id&ref_topic=14940">Cara menggunakan Google Drive (Bahasa Indonesia)</a> dan <a href="https://support.google.com/a/users/answer/9310351?hl=id">cara menggunakan Drive Bersama</a></p>
+</div>
   
 ## Mengelola Dokumen di Google Drive  
   
@@ -43,10 +45,12 @@ Ada dua set format dokumen *office* (teks-spreadsheet-presentasi) yang umum digu
     - Google Docs [docs.google.com/document](http://docs.google.com/) (ekuivalen dengan Microsoft Word)  
     - Google Sheets [docs.google.com/spreadsheets](http://docs.google.com/spreadsheets) (ekuivalen dengan Microsoft Excel)  
     - Google Slides [docs.google.com/presentation](http://docs.google.com/presentation) (ekuivalen dengan Microsoft PowerPoint)  
-  
-> [!info]  
-> Dokumen Google Docs nantinya dapat dikonversi menjadi dokumen Microsoft Office (.docx, .xlsx, .pptx). ([Lihat ↓](#mengelola-file-docs))  
-  
+
+<div class="card hint">
+  <p>ℹ️</p>
+  <p>Dokumen Google Docs nantinya dapat dikonversi menjadi dokumen Microsoft Office (.docx, .xlsx, .pptx). (<a href="#mengelola-file-docs">Lihat ↓</a>)</p>
+</div>
+
 Google Docs dan Microsoft Office memiliki peruntukan yang berbeda. Untuk keperluan kolaborasi dan pembaharuan data secara *real-time*, Google Docs lebih cocok dipakai. Sedangkan untuk dokumen yang memerlukan formatting yang rumit, Microsoft Office lebih ahli.  
   
 <h3 id="membedakan">Membedakan file Microsoft Office (.docx, .xlsx, .pptx) dan file Google Docs (.gdoc, .gsheet, .gslides)</h3>
@@ -57,7 +61,7 @@ Berikut adalah perbedaan file-file Google Docs dan Microsoft Office:
   
 | **Microsoft Office** | **Google Docs** |  
 | --- | --- |  
-| ![250](files/microsoft-office.webp) | ![250](files/google-docs.webp) |  
+| <img src="files/microsoft-office.webp" width="250"> | <img src="files/google-docs.webp" width="250"> |  
 | Secara default, file Microsoft Office jika diupload ke Google Drive akan mempertahankan ekstensi (.docx, .xlsx, .pptx) dalam nama filenya, contoh: *Panduan.docx* atau *Perhitungan.xlsx* | File-file Google Docs bisa langsung dibaca dan diedit di web browser oleh siapa saja yang memiliki akses. |  
   
 ### Cara mengelola file Microsoft Office  
@@ -78,17 +82,20 @@ Berikut langkah-langkahnya:
 4. Klik kanan file yang akan diperbarui kemudian klik **Manage versions**  
 5. Klik tombol **`UPLOAD NEW VERSION`** lalu pilih file yang sudah diedit. Klik tombol **Open** untuk meng-upload file tersebut.  
 6. Selesai. File yang tersimpan dalam Google Drive kini sudah tergantikan dengan versi yang baru.  
-  
->[!info]+  
->Perbedaan fitur ini dengan cara manual (upload file baru – hapus file lama) adalah file yang lama masih tersimpan dan dapat di-download maupun di-restore sebagai versi aktif, namun tidak membingungkan pengguna yang mencari versi aktif file tersebut.  
+
+<div class="card hint">
+  <p>ℹ️</p>
+  <p>Perbedaan fitur ini dengan cara manual (upload file baru – hapus file lama) adalah file yang lama masih tersimpan dan dapat di-download maupun di-restore sebagai versi aktif, namun tidak membingungkan pengguna yang mencari versi aktif file tersebut.</p>
+</div>  
   
 <h4 id="drive-desktop">Google Drive for Desktop</h4>
   
 Google Drive for Desktop memungkinkan kita untuk mengelola file-file Google Drive melalui file explorer seolah file tersebut merupakan file lokal di komputer.  
   
->[!tip]  
->  
->[Pelajari cara menginstal dan menggunakan Google Drive for Desktop](./backup-file-tugas-kuliah-atau-pekerjaan-secara-otomatis)
+<div class="card hint">
+  <p>ℹ️</p>
+  <p><a href="./backup-file-tugas-kuliah-atau-pekerjaan-secara-otomatis">Pelajari cara menginstal dan menggunakan Google Drive for Desktop</a></p>
+</div>
 
 <h4 id="docs-browser">Edit di browser menggunakan Google Docs</h4>
   
@@ -101,6 +108,8 @@ Di Google Drive, klik dua kali file Office. File akan terbuka di Google Dokumen,
 File Google Docs dapat diedit langsung di browser oleh satu orang maupun beberapa orang secara bersamaan.
   
 Di Google Drive, klik dua kali file Google Docs. File akan terbuka di Google Dokumen, Spreadsheet, atau Slide. Jika terbuka dalam mode preview (tidak bisa diedit) maka klik **`Buka dengan`** lalu pilih aplikasi yang sesuai. Setiap perubahan akan otomatis tersimpan.
-  
->[!tip]+  
->Cara [mendownload, mencetak, atau mengirimkan file Google Docs sebagai file Office](https://support.google.com/a/users/answer/9306091?hl=id)
+
+<div class="card hint">
+  <p>ℹ️</p>
+  <p>Cara <a href="https://support.google.com/a/users/answer/9306091?hl=id">mendownload, mencetak, atau mengirimkan file Google Docs sebagai file Office</a></p>
+</div>
