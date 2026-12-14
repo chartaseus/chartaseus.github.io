@@ -1,7 +1,7 @@
 ---
 date: 2021-09-28
 updated:
-  - 2026-12-14T11:26:20+07:00
+  - 2026-12-14T12:39:59+07:00
   - 2026-06-15T08:48:48+07:00
   - 2025-12-30T06:41:17+07:00
   - 2025-11-16T16:29:33+07:00
@@ -106,4 +106,4 @@ Di Google Drive, klik dua kali file Google Docs. File akan terbuka di Google Dok
 >[!tip]+  
 >Cara [mendownload, mencetak, atau mengirimkan file Google Docs sebagai file Office](https://support.google.com/a/users/answer/9306091?hl=id)  
   
-Baca juga [cara mem-backup file secara otomatis dari komputer ke Google Drive](../backup-file-tugas-kuliah-atau-pekerjaan-secara-otomatis/backup-file-tugas-kuliah-atau-pekerjaan-secara-otomatis.md).  
+Baca juga [Backup file tugas kuliah atau pekerjaan secara otomatis](backup-file-tugas-kuliah-atau-pekerjaan-secara-otomatis).  
