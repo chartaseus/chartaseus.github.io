@@ -7,6 +7,7 @@ title: Projects
 description:
 enveloppe_publish: true
 created: 2026-12-13T07:59:24+07:00
+layout: base.html
 ---
 ## [Chord Transposer](https://chordtransposer.yay.boo)  
 I found no tools for when I just want to transpose a few chord up and down, so I made the simplest chord transposer for myself.  
@@ -18,4 +19,4 @@ Simple bookshelf app. A `localStorage` exercise.
 An Express server to run Moka, a self-contained wiki engine made by m15o. Originally a Glitch project.  
   
 ## [Coret](https://chartaseus.github.io/coret)  
-A JavaScript etch-a-sketch  
+A JavaScript etch-a-sketch
