@@ -7,6 +7,7 @@ updated:
   - 2025-11-06T04:49:21+07:00
   - 2025-11-05T16:23:10+07:00
 tags:
+  - post
   - no-code
   - tips-and-trick
   - lang-english
@@ -28,4 +29,4 @@ So, there you go. Have fun browsing those two sites and may you find the books y
   
 فتي  
   
-Posted on [July 25, 2016](https://fatiya.tech.blog/2016/07/25/how-to-read-books-without-buying-them/)  
+Posted on [July 25, 2016](https://fatiya.tech.blog/2016/07/25/how-to-read-books-without-buying-them/)

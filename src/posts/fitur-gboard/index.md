@@ -10,6 +10,7 @@ title: Enam fitur keren di Gboard
 description: Ternyata banyak juga hal-hal yang bisa dilakukan dengan Gboard, juga fitur-fitur yang menunjang produktivitas. Dalam post ini, saya ingin berbagi beberapa fitur dan trik yang saya temukan.
 slug: fitur-gboard
 tags:
+  - post
   - tips-and-trick
   - lang-bahasa-Indonesia
 enveloppe_publish: true
@@ -47,4 +48,4 @@ Sekian, semoga bermanfaat!
     
 فتي    
     
-Posted on [December 19, 2018](https://fatiya.tech.blog/?p=57)  
+Posted on [December 19, 2018](https://fatiya.tech.blog/?p=57)

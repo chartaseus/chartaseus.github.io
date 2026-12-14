@@ -8,6 +8,7 @@ updated:
 title: Scan dokumen dengan smartphone
 description: Kalau kamera smartphonemu bisa memotret tulisan dengan jelas, berarti smartphonemu bisa digunakan untuk memindai dokumen dengan kualitas tak kalah dari scanner pada umumnya.
 tags:
+  - post
   - tutorial
   - no-code
   - lang-bahasa-Indonesia
@@ -30,4 +31,4 @@ Untuk menambah halaman dalam file yang sama, tekan ikon **+** di bawah pratinjau
   
 Kalau semua halaman sudah sesuai dengan tampilan yang diinginkan, tekan ikon centang dan dokumen akan tersimpan di Google Drive dalam format PDF. File ini dapat diunduh atau dikirim sesuai kebutuhan.  
   
-Posted on [February 14, 2019](https://fatiya.tech.blog/2019/02/14/scan-dokumen-dengan-smartphone/)  
+Posted on [February 14, 2019](https://fatiya.tech.blog/2019/02/14/scan-dokumen-dengan-smartphone/)

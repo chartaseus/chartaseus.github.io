@@ -8,6 +8,7 @@ updated:
 title: Backup file tugas kuliah atau pekerjaan secara otomatis
 description: Tidak perlu khawatir lupa backup dan sebagainya, karena ada cara supaya kamu bisa mengakses file-file Google Drive langsung lewat file explorer di komputermu.
 tags:
+  - post
   - tutorial
   - no-code
   - lang-bahasa-Indonesia
@@ -97,4 +98,4 @@ _1 September 2023 – Instruksi dan screenshot diperbarui sesuai dengan versi Go
   
 _9 Januari 2021 – Screenshot diperbarui sesuai tampilan Google Drive saat ini dengan bahasa antarmuka Bahasa Indonesia. Semoga tutorial ini bermanfaat buat teman-teman yang saat ini belajar atau bekerja dari rumah._  
   
-Posted on [December 7, 2018](https://fatiya.tech.blog/2018/12/07/backup-otomatis/)  
+Posted on [December 7, 2018](https://fatiya.tech.blog/2018/12/07/backup-otomatis/)

@@ -8,6 +8,7 @@ title: Cara membantu orang lain mengoperasikan komputer.
 description: Terjemahan “How to help someone use a computer.” Membantu orang lain mengoperasikan komputer tanpa mengintimidasi.
 slug: how
 tags:
+  - post
   - tips-and-trick
   - lang-bahasa-Indonesia
 created: 2026-12-11T22:04:04+07:00
@@ -46,4 +47,4 @@ Setelah meyakinkan diri akan hal-hal tersebut, Anda akan cenderung lebih mudah m
   
 ---  
   
-Diterjemahkan oleh [Fatiya](https://chartaseus.github.io) dari “How to help someone use a computer." [_The Network Observer_](https://pages.gseis.ucla.edu/faculty/agre/tno/may-1994.html#how) 1(5), Mei 1994.  
+Diterjemahkan oleh [Fatiya]({{site.baseurl}}) dari “How to help someone use a computer." [_The Network Observer_](https://pages.gseis.ucla.edu/faculty/agre/tno/may-1994.html#how) 1(5), Mei 1994.
