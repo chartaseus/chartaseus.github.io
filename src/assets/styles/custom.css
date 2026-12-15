@@ -1,5 +1,5 @@
 ul {
-  list-style-type: "⨳ ";
+  list-style-type: "✿ ";
 }
 
 nav > ul > li:first-child > a {
@@ -9,12 +9,12 @@ nav > ul > li:first-child > a {
 ul.tags {
   list-style: none;
   padding-left: 0;
+
   li {
     display: inline;
     border: 1px solid var(--cmed);
     border-radius: 15px;
     background-color: var(--cemphbg);
-    padding: 4px;
     font-size: smaller;
 
     a {

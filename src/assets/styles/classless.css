@@ -11,19 +11,21 @@ Table of Contents:
 /* 1. Theme Settings ––––––––––––––––––––-–––––––––––––– */
 
 
-:root, html[data-theme='sepia']{
-	--rem: 14pt;
-	--width: 48rem;
-	--font-p: 1em/1.6 'Libertinus Serif', Times, serif;
-	--font-h: 1em/1.6 'Libertinus Sans', Helvetica, sans;
-	--font-c: 85%/1.4 monospace;
-	--ornament: "☙ ❧";
+:root, html[data-theme='sakura']{
+	--navpos: absolute;
+	--width: 684px;
+	--rem:  18px;
+	--font-p: 1em/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+	--font-h: 1em/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+	--font-c: .8em/1.4 monospace;
+	--ornament: "";
+	--border: 1px solid var(--cmed);
 	/* foreground   | background color */
-	--cfg:    #433;   --cbg: #fefbf4;
-	--cdark: #6c605c; --clight: #f3efea;
-	--cmed: #a8928e;
-	--clink: #bd0000;
-	--cemph: #a35403; --cemphbg:  #a3540310;
+	--cfg:   #4a4a4a; --cbg: #f9f9f9;
+	--cdark: #4a4a4a; --clight: #f1f1f1;
+	--cmed: #d1d1d1;
+	--clink: #1d7484;
+	--cemph: #982c61; --cemphbg: #982c6110;
 }
 
 
