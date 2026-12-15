@@ -1,7 +1,7 @@
 ---
 date: 2026-05-01
 updated:
-  - 2026-12-13T14:32:43+07:00
+  - 2026-12-15
   - 2026-05-01T13:25:24+07:00
 title: Projects
 description:
@@ -9,6 +9,11 @@ enveloppe_publish: true
 created: 2026-12-13T07:59:24+07:00
 layout: page.md
 ---
+## [Microposting](https://micropost.val.run)
+A single-user app meant for microblogging without the social aspect.
+
+<p><small><a href="https://www.val.town/x/foliage/microposting">Hosted on Val Town</a> but looking to move to a different hosting platform as Val Town is shutting down on January 10, 2027. (<a href="https://github.com/chartaseus/vt-backup-microposting">Archived on GitHub</a>).</small></p>
+
 ## [Chord Transposer](https://chordtransposer.yay.boo)  
 I found no tools for when I just want to transpose a few chord up and down, so I made the simplest chord transposer for myself.  
   
