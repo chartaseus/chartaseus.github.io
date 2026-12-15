@@ -1,4 +1,7 @@
+import mark from "markdown-it-mark";
+
 export default async function (eleventyConfig) {
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(mark));
   eleventyConfig.setInputDirectory("src");
   eleventyConfig.setLiquidOptions({
     jsTruthy: true,
@@ -10,5 +13,5 @@ export default async function (eleventyConfig) {
     return `<figure>
 ${image}<figcaption>${caption}</figcaption>
 </figure>`;
-	});
+  });
 }

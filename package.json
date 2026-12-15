@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/chartaseus/chartaseus.github.io#readme",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it-mark": "^4.0.0"
   }
 }
