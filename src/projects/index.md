@@ -7,7 +7,7 @@ title: Projects
 description:
 enveloppe_publish: true
 created: 2026-12-13T07:59:24+07:00
-layout: base.html
+layout: page.md
 ---
 ## [Chord Transposer](https://chordtransposer.yay.boo)  
 I found no tools for when I just want to transpose a few chord up and down, so I made the simplest chord transposer for myself.  
