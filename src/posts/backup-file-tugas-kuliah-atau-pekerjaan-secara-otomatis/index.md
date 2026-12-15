@@ -12,8 +12,6 @@ tags:
   - tutorial
   - no-code
   - lang-bahasa-Indonesia
-enveloppe_publish: true
-created: 2026-10-06T12:50:18+07:00
 ---
 _Edit 1 September 2023 – Instruksi dan screenshot diperbarui sesuai dengan versi Google Drive terbaru._  
   

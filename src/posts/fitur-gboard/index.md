@@ -13,8 +13,6 @@ tags:
   - post
   - tips-and-trick
   - lang-bahasa-Indonesia
-enveloppe_publish: true
-created: 2026-12-11T22:07:23+07:00
 ---
 Apakah kamu salah satu dari satu miliar pengguna Android yang menggunakan Gboard? Mungkin kamu bahkan tidak tahu nama aplikasi keyboard di ponselmu, karena sudah terpasang begitu saja sejak awal. Kemungkinan, keyboardmu adalah Gboard. Saya juga pakai Gboard karena sudah terpasang sejak awal di smartphone saya. Untungnya, Gboard punya tampilan yang elegan dan banyak fitur yang bisa dioptimalkan sesuai cara mengetik kita.    
     

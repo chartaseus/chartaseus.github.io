@@ -11,8 +11,6 @@ tags:
   - post
   - tips-and-trick
   - lang-bahasa-Indonesia
-created: 2026-12-11T22:04:04+07:00
-enveloppe_publish: true
 ---
 > Setiap kali mereka mulai menyalahkan diri sendiri, salahkan komputernya  
   

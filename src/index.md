@@ -4,8 +4,6 @@ date: 2025-11-04
 updated:
   - 2025-11-22T22:16:54+07:00
   - 2025-11-09T19:29:55+07:00
-enveloppe_publish: true
-created: 2026-12-13T07:31:10+07:00
 layout: base.html
 ---
 

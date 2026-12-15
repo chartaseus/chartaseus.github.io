@@ -15,8 +15,6 @@ tags:
   - tips-and-trick
   - no-code
   - lang-bahasa-Indonesia
-enveloppe_publish: true
-created: 2026-12-11T22:08:37+07:00
 ---
 ## Akses Google Drive  
   

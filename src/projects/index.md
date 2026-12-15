@@ -4,9 +4,7 @@ updated:
   - 2026-12-15
   - 2026-05-01T13:25:24+07:00
 title: Projects
-description:
-enveloppe_publish: true
-created: 2026-12-13T07:59:24+07:00
+description: Projects I've made for humans with Computer
 layout: page.md
 ---
 ## [Microposting](https://micropost.val.run)
