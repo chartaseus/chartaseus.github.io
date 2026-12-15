@@ -1,17 +1,11 @@
-# Quartz v4
+# chartaseus.github.io
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+This is my personal site for tech-related stuff. Previously built with [Quartz](https://quartz.jzhao.xyz), now rebuilt from the ground up with [Eleventy](https://11ty.dev).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+## Scripts
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+`npm run build`: build site
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+`npm run watch`: start a hot-reloading local web server at `http://localhost:8080`
 
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+`npm run watch:i`: only rebuild files that have changed
