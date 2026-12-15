@@ -12,5 +12,9 @@ ul.tags {
     background-color: var(--cemphbg);
     padding: 4px;
     font-size: smaller;
+
+    a {
+      text-decoration: none;
+    }
   }
 }
