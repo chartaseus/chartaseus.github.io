@@ -25,3 +25,23 @@
   font-weight: bold;
   src: url('/assets/fonts/LibertinusSerif-BoldItalic.woff2') format('woff2');
 }
+
+@font-face {
+  font-family: 'Libertinus Sans';
+  font-display: swap;
+  src: url('/assets/fonts/LibertinusSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Libertinus Sans';
+  font-display: swap;
+  font-style: italic;
+  src: url('/assets/fonts/LibertinusSans-Italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Libertinus Sans';
+  font-display: swap;
+  font-weight: bold;
+  src: url('/assets/fonts/LibertinusSans-Bold.woff2') format('woff2');
+}
