@@ -1,3 +1,7 @@
+ul {
+  list-style-type: "⨳ ";
+}
+
 nav > ul > li:first-child > a {
   text-decoration: none;
 }
