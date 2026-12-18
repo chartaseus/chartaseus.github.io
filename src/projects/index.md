@@ -7,6 +7,9 @@ title: Projects
 description: Projects I've made for humans with Computer
 layout: page.md
 ---
+## [last-listen](https://github.com/chartaseus/last-listenbrainz)
+An HTML custom element that display your now playing or recently played track via ListenBrainz.
+
 ## [Microposting](https://micropost.val.run)
 A single-user app meant for microblogging without the social aspect.
 
