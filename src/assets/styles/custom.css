@@ -22,3 +22,13 @@ ul.tags {
     }
   }
 }
+
+.nowplaying {
+  overflow-x: hidden;
+  padding-block: 1em;
+  min-height: 3em;
+
+  ::part(a) {
+    color: var(--clink);
+  }
+}

@@ -6,7 +6,10 @@ updated:
   - 2025-11-09T19:29:55+07:00
 layout: base.html
 ---
-
+<script src="./files/last-listen.js" defer></script>
+<div class="nowplaying">
+  <last-listen></last-listen>
+</div>
 <div class="card warn">
   <p><strong>🚧 Under Construction</strong></p>
   <p>I'm currently migrating this site to <a href="https://11ty.dev">Eleventy</a>. A lot of stuff haven't been readded yet.</p>
