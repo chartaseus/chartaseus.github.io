@@ -6,9 +6,10 @@ updated:
   - 2025-11-09T19:29:55+07:00
 layout: base.html
 ---
-<script src="./files/last-listen.js" defer></script>
+<script src="https://raw.githack.com/chartaseus/last-listenbrainz/main/lastListen.js" defer></script>
+
 <div class="nowplaying">
-  <last-listen></last-listen>
+  <last-listen data-username="semenjana"></last-listen>
 </div>
 <div class="card warn">
   <p><strong>🚧 Under Construction</strong></p>
