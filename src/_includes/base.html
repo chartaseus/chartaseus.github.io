@@ -17,7 +17,25 @@
     </li>
     <li><a href="/projects/">Projects</a></li>
     <li class="float-right"><a href="https://github.com/chartaseus/chartaseus.github.io">GitHub</a></li>
+    <li class="float-right sticky"><button type="button" id="theme-btn" onclick="toggleDarkMode(this)">☪</button></li>
   </ul>
 </nav>
 {{ content }}
+<script>
+  var saved = localStorage.getItem('theme');
+  var prefersDark = matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'sakura'));
+
+  if (document.documentElement.getAttribute('data-theme') === 'dark') {
+      document.getElementById('theme-btn').textContent = '☀';
+    }
+
+  function toggleDarkMode(el) {
+    var root = document.documentElement;
+    var theme = root.getAttribute('data-theme') === 'dark' ? 'sakura' : 'dark';
+    root.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+    el.textContent = theme === 'dark' ? '☀' : '☪';
+  }
+</script>
 <script data-goatcounter="https://chartaseus.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -11,7 +11,7 @@ Table of Contents:
 /* 1. Theme Settings ––––––––––––––––––––-–––––––––––––– */
 
 
-:root, html[data-theme='sakura']{
+html, html[data-theme='sakura']{
 	--navpos: absolute;
 	--width: 684px;
 	--rem:  18px;
@@ -26,6 +26,18 @@ Table of Contents:
 	--cmed: #d1d1d1;
 	--clink: #1d7484;
 	--cemph: #982c61; --cemphbg: #982c6110;
+}
+
+html[data-theme='dark'] {
+	/* foreground   | background color */
+	--cfg:     #cecbc4;
+	--cbg:     #252220;
+	--cdark:   #999;
+	--clight:  #333;
+	--cmed:    #566;
+	--clink:   #c180a0;
+	--cemph:   #609da8;
+	--cemphbg: #0b91;
 }
 
 
